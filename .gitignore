@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Environment variables
+.env
+*.env
+
+# Archivos de entorno virtual
+venv/
+.venv/
+
+# 🆕 Archivos BAT (los que usas para ejecutar)
+*.bat
+!README.bat  # Esto EXCLUIRÍA archivos llamados README.bat si los quisieras incluir
+
+# Archivos temporales de tu proyecto
+*.log
+*.tmp
+*.temp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Model files (son grandes)
+models/
+*.bin
+*.pth
+*.onnx
+
+# FAISS indices
+*.faiss
+*.pkl
+
+# Archivos de respaldo
+backup/
+*.bak
